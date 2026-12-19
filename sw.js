@@ -1,4 +1,4 @@
-const CACHE_NAME = 'kadro-act-ios-v1-7';
+const CACHE_NAME = 'kadro-act-ios-v1-8';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-180.png', './icon-512.png'];
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE_NAME).then((c) => c.addAll(ASSETS)).then(() => self.skipWaiting()));
